@@ -1,0 +1,5 @@
+A = float(input('masukkan angka pertama'))
+B = float(input('masukkan angka kedua'))
+Hasil = (A + B)
+print(f'Hasilnya : {Hasil}')
+print('hasilnya : ', A + B)
